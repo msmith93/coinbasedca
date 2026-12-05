@@ -14,7 +14,7 @@ BUY_PRODUCTS = [
         "dollar_amount_buy": "1",
     },
     {
-        "product_id": "DOGE-USD",
+        "product_id": "SOL-USD",
         "dollar_amount_buy": "1",
     },
 ]
